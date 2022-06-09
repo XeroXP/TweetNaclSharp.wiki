@@ -54,8 +54,6 @@ Console.WriteLine(JsonConvert.SerializeObject(decrypted) + '\n' +  JsonConvert.S
 ## box
 Example using asymmetric public key encryption. A secret and public key pair are generated twice (pairA, pairB) and data is encrypted with pairA.secretKey+pairB.publicKey and decrypted with pairB.secretKey+pairA.publicKey.
 
-Lightly uses typescript.
-
 ```csharp
 using Newtonsoft.Json;
 using TweetNaclSharp;
